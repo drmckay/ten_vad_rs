@@ -1,0 +1,16 @@
+[package]
+name = "ten_vad"
+version = "0.1.0"
+edition = "2024"
+description = "High-performance Voice Activity Detection (VAD) library using ONNX Runtime, based on TEN Framework."
+license = "Apache-2.0"
+repository = "https://github.com/drmckay/ten_vad_rs"
+keywords = ["vad", "audio", "speech", "voice", "onnx"]
+categories = ["multimedia::audio", "science"]
+exclude = ["/tests", "/examples"]
+
+[dependencies]
+libc = "0.2"
+
+[build-dependencies]
+cc = "1.0"
